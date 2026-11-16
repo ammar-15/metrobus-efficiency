@@ -1,6 +1,6 @@
 # Metrobus trunk-and-feeder plan
 
-Generated from the Metrobus GTFS schedule for **2026-11-09** (busiest weekday in the feed).
+Generated from the Metrobus GTFS schedule for **2026-11-16** (busiest weekday in the feed).
 Today: 22 routes, 861 weekday trips, 923 stops
 (grouped into 712 places after merging paired stops across the street).
 
@@ -9,9 +9,9 @@ Today: 22 routes, 861 weekday trips, 923 stops
 |  | Today | Proposed | Change |
 |---|---|---|---|
 | Peak buses in service | 45 | 74 | +29 |
-| Weekday revenue hours | 534.1 | 925.8 | +392 |
+| Weekday revenue hours | 534.1 | 924.6 | +390 |
 | Places with frequent service (≈15 min or better) | 3.9% | 27.7% |  |
-| Bus activity at frequent places | 19.2% | 50.9% |  |
+| Bus activity at frequent places | 19.2% | 50.8% |  |
 
 Proposed: **3 trunk lines** every 10 min and
 **33 feeder lines** every 30 min,
@@ -44,7 +44,7 @@ by a trunk stop within 400 m or a feeder stop.
 | F4 | feeder | Hamilton Ave near Shaw St → Lemarchant Rd after Barters Hill | Hamilton Ave near Shaw St, Lemarchant Rd after Barters Hill | 2 | 5 | 1.9 | 5.7 | 30.0 | 1 | 6.8 |
 | F5 | feeder | Kings Bridge Rd at Lake Ave → Torbay Road Mall | Kings Bridge Rd at Lake Ave, Torbay Road Mall | 2 | 24 | 5.7 | 19.9 | 30.0 | 2 | 23.9 |
 | F6 | feeder | Elizabeth Ave before New Cove Rd → Elizabeth Ave opp Whiteway St | Elizabeth Ave before New Cove Rd, Elizabeth Ave opp Whiteway St | 2 | 9 | 2.8 | 10.0 | 30.0 | 1 | 12.0 |
-| F7 | feeder | Paradise Double Ice Complex → Avalon Mall | Avalon Mall | 30 | 33 | 12.4 | 42.9 | 30.0 | 4 | 51.4 |
+| F7 | feeder | Paradise Double Ice Complex → Avalon Mall | Avalon Mall | 30 | 33 | 12.4 | 41.9 | 30.0 | 4 | 50.2 |
 | F8 | feeder | Village Shopping Centre → Avalon Mall | Village Shopping Centre, Avalon Mall | 19 | 30 | 9.6 | 33.3 | 30.0 | 3 | 40.0 |
 | F9 | feeder | Stavanger Dr near  Staples → Torbay Road Mall | Torbay Road Mall | 3 | 14 | 4.8 | 20.0 | 30.0 | 2 | 24.0 |
 | F10 | feeder | Kings Bridge Rd at Lake Ave → Kings Bridge Rd at Lake Ave | Kings Bridge Rd at Lake Ave, Water St at Convention Centre, Water St before Harbour Dr | 3 | 7 | 4.4 | 22.8 | 30.0 | 1 | 13.7 |
